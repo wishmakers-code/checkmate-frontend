@@ -1,6 +1,7 @@
 {
-  "name": "free-nextjs-admin-dashboard",
-  "version": "2.2.1",
+  "name": "checkmate-frontend",
+  "version": "0.1.0",
+  "description": "Checkmate – AI-powered resume & job search dashboard",
   "private": true,
   "scripts": {
     "dev": "next dev",
